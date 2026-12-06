@@ -1,3 +1,10 @@
+# Versión 2026.12.06 (2026-12-06)
+
+- Actualiza la imagen privada, publicada y validada para amd64 y aarch64.
+- Añade en la pantalla de alarma un boton para activar o desactivar el sistema de sensores segun su estado actual.
+- El nuevo boton conserva la proteccion CSRF y vuelve a la pantalla de origen, tambien por Ingress.
+- La fusion del catalogo y la actualizacion en Home Assistant siguen siendo manuales.
+
 # Versión 2026.12.01 (2026-12-01)
 
 - Actualiza la imagen privada, publicada y validada para amd64 y aarch64.
