@@ -1,3 +1,7 @@
+# Versión 2026.12.22 (2026-12-22)
+
+- Actualiza la imagen privada para amd64 y aarch64 con mejoras de presentación en la interfaz web.
+
 # Versión 2026.12.06 (2026-12-06)
 
 - Actualiza la imagen privada, publicada y validada para amd64 y aarch64.
