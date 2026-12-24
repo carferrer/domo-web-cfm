@@ -1,3 +1,7 @@
+# Versión 2026.12.24 (2026-12-24)
+
+- Mejora la presentación de los listados en la interfaz web.
+
 # Versión 2026.12.22 (2026-12-22)
 
 - Actualiza la imagen privada para amd64 y aarch64 con mejoras de presentación en la interfaz web.
