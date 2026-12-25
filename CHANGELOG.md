@@ -1,8 +1,9 @@
 # Versión 2026.12.25.2 (2026-12-25)
 
 - Actualiza la imagen privada, publicada y validada para amd64 y aarch64.
-- Revisar las notas funcionales antes de fusionar este PR.
-- La fusion del catalogo y la actualizacion en Home Assistant siguen siendo manuales.
+- El listado de accesos muestra el nombre junto al identificador del servidor y del usuario.
+- La pantalla de bloqueos permite alternar entre los actuales y el histórico de desbloqueos.
+- Antes de actualizar, comprueba que la base de datos tiene preparado el histórico. Solo se registran los desbloqueos posteriores a su activación.
 
 # Versión 2026.12.25.1 (2026-12-25)
 
