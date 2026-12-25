@@ -1,8 +1,9 @@
 # Versión 2026.12.25.3 (2026-12-25)
 
 - Actualiza la imagen privada, publicada y validada para amd64 y aarch64.
-- Revisar las notas funcionales antes de fusionar este PR.
-- La fusion del catalogo y la actualizacion en Home Assistant siguen siendo manuales.
+- El inicio de sesión web directo bloquea la IP tras tres fallos en cinco minutos, incluidos los intentos con usuarios inexistentes.
+- La IP permanece bloqueada hasta su desbloqueo manual. La lista se comparte con Atajos y la API PHP.
+- Se mantiene el bloqueo permanente de usuario. Ingress queda exento únicamente del bloqueo por IP.
 
 # Versión 2026.12.25.2 (2026-12-25)
 
