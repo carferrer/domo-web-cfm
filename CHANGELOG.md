@@ -1,3 +1,7 @@
+# Versión 2026.12.26 (2026-12-26)
+
+- Actualiza las tablas informativas de rutas de entrada y salida de la interfaz web.
+
 # Versión 2026.12.25.4 (2026-12-25)
 
 - Actualiza la imagen privada, publicada y validada para amd64 y aarch64.
