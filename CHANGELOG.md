@@ -1,8 +1,6 @@
 # Versión 2026.12.26 (2026-12-26)
 
-- Actualiza la imagen privada, publicada y validada para amd64 y aarch64.
-- Revisar las notas funcionales antes de fusionar este PR.
-- La fusion del catalogo y la actualizacion en Home Assistant siguen siendo manuales.
+- Actualiza las tablas informativas de rutas de entrada y salida de la interfaz web.
 
 # Versión 2026.12.25.4 (2026-12-25)
 
